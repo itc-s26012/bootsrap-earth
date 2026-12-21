@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: sans-serif;
+  color: #1e3558;
+  background: #f5f9ff;
+}
+
+/* タイトル */
+h1 {
+  margin: 0 0 30px;
+  padding: 45px 20px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #12366d, #168bd0);
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  letter-spacing: 0.08em;
+  box-shadow: 0 5px 15px #12366d30;
+}
+
+/* 説明エリア */
+.description {
+  max-width: 900px;
+  margin: 0 auto 25px;
+  padding: 30px;
+  border: 1px solid #cfe2ff;
+  border-radius: 15px;
+  background: white;
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* リンク一覧 */
+ul {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+/* リンクの間隔 */
+li {
+  margin-bottom: 15px;
+}
+
+/* ボタン */
+li a {
+  display: block;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #168bd0, #0758c9);
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px #12366d25;
+  transition: 0.2s;
+}
+
+/* マウスを乗せたとき */
+li a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px #12366d35;
+  background: #104fa8;
+}
+
+/* スマートフォン向け */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  h1 {
+    padding: 30px 10px;
+    font-size: 1.8rem;
+  }
+
+  .description {
+    padding: 20px;
+  }
+
+  li a {
+    padding: 17px 10px;
+    font-size: 1rem;
+  }
+}
