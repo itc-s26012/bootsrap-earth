@@ -6,7 +6,7 @@
 // ----- ★4 地震の件数 -----
 // quakes は、地震がたくさん入った配列。配列の「長さ」を返そう
 function getCount(quakes) {
-  return 0;                                 // ★4 0 を書きかえる
+  return quakes.length;                     // ★4 0 を書きかえる
 }
 
 // ----- ★5 地震1件（q）から、ほしい情報を取り出す -----
@@ -14,7 +14,7 @@ function getPlace(q) {
   return q.properties.place;                // 見本：場所（place）を取り出す
 }
 function getMag(q) {
-  return 0;                                 // ★5 大きさ（mag）を取り出す
+  return q.properties.mag;                                 // ★5 大きさ（mag）を取り出す
 }
 function getDepth(q) {
   return q.geometry.coordinates[2];         // 見本：深さを取り出す（3番目なので [2]）
@@ -25,7 +25,7 @@ function getX(lon) {
   return (lon + 360) % 360;                 // 見本：経度 → 横の位置
 }
 function getY(lat) {
-  return 90;                                // ★6 緯度（lat） → たての位置
+  return 90 - lat;                                // ★6 緯度（lat） → たての位置
 }
 
 // ----- ★7 1文字の謎 -----
@@ -34,11 +34,11 @@ function isUnder(depth) {
   return depth < LIMIT;                     // 見本：LIMIT「未満」
 }
 function isUpTo(depth) {
-  return depth < LIMIT;                     // ★7 LIMIT「以下」にする
+  return depth <= LIMIT;                     // ★7 LIMIT「以下」にする
 }
 
 // ----- ★8 どこのデータを読む？ -----
-const DATA_URL = "data/observation.json";   // ★8 近藤の保存データ → いまの地球のデータ
+const DATA_URL = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson"; // ★8 近藤の保存データ → いまの地球のデータ
 
 
 
